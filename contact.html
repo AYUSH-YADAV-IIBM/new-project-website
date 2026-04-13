@@ -1,27 +1,81 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Contact</title>
+<title>Contact | Priyatam</title>
 
 <style>
-body{background:#0f172a;color:white;text-align:center;font-family:sans-serif}
-form{display:flex;flex-direction:column;width:250px;margin:auto;gap:10px}
-input,textarea{padding:10px}
-button{background:#38bdf8;padding:10px}
+body{
+background:#0f172a;
+color:white;
+text-align:center;
+font-family:sans-serif;
+margin:0;
+}
+
+/* Container */
+.container{
+padding:40px 20px;
+}
+
+/* Form */
+form{
+display:flex;
+flex-direction:column;
+width:300px;
+margin:auto;
+gap:15px;
+}
+
+/* Input */
+input, textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+outline:none;
+}
+
+/* Button */
+button{
+background:#38bdf8;
+padding:12px;
+border:none;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #38bdf8;
+}
 </style>
 
 </head>
 
 <body>
 
-<h1>Contact</h1>
+<div class="container">
 
-<form>
-<input placeholder="Name">
-<input placeholder="Email">
-<textarea placeholder="Message"></textarea>
-<button>Send</button>
+<h1>Contact Me 📞</h1>
+
+<!-- 🔥 NETLIFY FORM -->
+<form name="contact" method="POST" data-netlify="true">
+
+<!-- IMPORTANT hidden input -->
+<input type="hidden" name="form-name" value="contact">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message 🚀</button>
+
 </form>
+
+</div>
 
 </body>
 </html>
