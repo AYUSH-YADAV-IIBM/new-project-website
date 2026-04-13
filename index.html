@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyatam | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+margin:0;
+font-family:sans-serif;
+color:white;
+background:#000;
+overflow-x:hidden;
+}
+
+/* 🎬 HERO */
+.hero{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.hero video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+}
+
+/* Navbar */
+nav{
+position:absolute;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+z-index:2;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* 🎯 Hero Content */
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+z-index:2;
+animation:fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translate(-50%,-60%);}
+to{opacity:1; transform:translate(-50%,-50%);}
+}
+
+.hero-content h1{
+font-size:55px;
+}
+
+.hero-content span{
+color:#38bdf8;
+}
+
+.hero-content h2{
+font-weight:400;
+line-height:1.5;
+}
+
+.hero-content p{
+opacity:0.8;
+margin-top:10px;
+}
+
+/* Button */
+.btn{
+background:#38bdf8;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+color:black;
+display:inline-block;
+margin:15px 5px;
+transition:0.3s;
+font-weight:bold;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px #38bdf8;
+}
+
+/* 📊 Stats */
+.stats{
+display:flex;
+justify-content:space-around;
+padding:50px;
+background:#020617;
+}
+
+.stat h2{
+color:#38bdf8;
+font-size:32px;
+}
+
+/* ⭐ Testimonials */
+.testimonials{
+padding:60px 20px;
+background:#0f172a;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.testimonial{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.testimonial:hover{
+transform:translateY(-8px);
+}
+
+.testimonial img{
+width:70px;
+height:70px;
+border-radius:50%;
+border:2px solid #38bdf8;
+margin-bottom:10px;
+}
+
+.testimonial h4{
+color:#38bdf8;
+margin:5px 0;
+}
+
+/* 💬 WhatsApp */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+padding:15px;
+border-radius:50%;
+font-size:22px;
+color:white;
+text-decoration:none;
+}
+
+/* 📱 Mobile */
+@media(max-width:768px){
+.hero-content h1{font-size:30px;}
+.stats{flex-direction:column;text-align:center;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🎬 HERO -->
+<section class="hero">
+
+<video autoplay muted loop playsinline>
+<source src="https://cdn.coverr.co/videos/coverr-working-on-a-video-editing-project-9716/1080p.mp4">
+</video>
+
+<div class="overlay"></div>
+
+<nav>
+<h2>PRIYATAM</h2>
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="project.html">Projects</a>
+<a href="video.html">Videos</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="hero-content">
+
+<h1>Hi, I'm <span>Priyatam</span></h1>
+
+<h1>I Create <span>Scroll-Stopping Videos</span> 🎬</h1>
+
+
+<h2 id="typing"></h2>
+
+<p>
+✔ Fast Delivery &nbsp; ✔ Premium Quality &nbsp; ✔ Creative Editing
+</p>
+<h2>Video Editor | Reels | YouTube | Cinematic</h2>
+
+<a href="project.html" class="btn">🎬 View My Work</a>
+<a href="contact.html" class="btn">💼 Hire Me</a>
+
+</div>
+
+</section>
+
+<!-- 📊 STATS -->
+<section class="stats">
+
+<div class="stat">
+<h2 id="clients">0</h2>
+<p>Clients</p>
+</div>
+
+<div class="stat">
+<h2 id="projects">0</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h2 id="views">0</h2>
+<p>Views Generated</p>
+</div>
+
+</section>
+
+<!-- ⭐ TESTIMONIALS -->
+<section class="testimonials">
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/80?img=1">
+<p>"Amazing editing! My reels went viral within days."</p>
+<h4>Rahul Sharma</h4>
+</div>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/80?img=2">
+<p>"Very professional and fast delivery."</p>
+<h4>Aman Verma</h4>
+</div>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/80?img=3">
+<p>"My videos look premium now."</p>
+<h4>Neha Gupta</h4>
+</div>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/80?img=4">
+<p>"Best editor I worked with."</p>
+<h4>Arjun Mehta</h4>
+</div>
+
+</section>
+
+<!-- 💬 WhatsApp -->
+<a href="https://wa.me/6205706883" class="whatsapp">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- 🔥 JS -->
+<script>
+// Typing Effect
+let text=["Reels Editing Expert","YouTube Video Specialist","Cinematic Storytelling"];
+let i=0,j=0,del=false;
+
+function type(){
+let t=text[i];
+document.getElementById("typing").innerHTML=t.substring(0,j);
+
+if(!del) j++; else j--;
+
+if(j==t.length) del=true;
+if(j==0){del=false;i=(i+1)%text.length;}
+
+setTimeout(type,80);
+}
+type();
+
+// Counter
+function animateCount(id,target,speed){
+let count=0;
+let el=document.getElementById(id);
+
+let interval=setInterval(()=>{
+count+=Math.ceil(target/100);
+
+if(count>=target){
+count=target;
+clearInterval(interval);
+}
+
+el.innerText=count+"+";
+},speed);
+}
+
+window.onload=()=>{
+animateCount("clients",10,30);
+animateCount("projects",50,20);
+animateCount("views",100,10);
+};
+</script>
+
+</body>
+</html>
